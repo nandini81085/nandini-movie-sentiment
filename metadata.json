@@ -1,0 +1,6 @@
+{
+  "name": "Movie Sentiment NLP Analyzer",
+  "description": "A fully functional NLP sentiment analysis web application for movie reviews, featuring custom 3D card interactions, fluid shader-like animations, and real-time deep sentiment diagnostics using the Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
